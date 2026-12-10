@@ -1,0 +1,15 @@
+{
+  "name": "pgsender",
+  "version": "1.0.0",
+  "description": "PgSender for AI agents: schedule and publish social posts across your connected accounts, answer comments and DMs, work with CRM contacts, opportunities and tasks, generate articles, images and video, and run live SEO research - through the hosted PgSender MCP server at mcp.pgsndrhq.com. Sign in with your PgSender account on first connect; no API key needed.",
+  "author": {
+    "name": "PgSender",
+    "email": "support@pgsndr.com",
+    "url": "https://pgsndr.com"
+  },
+  "homepage": "https://pgsndr.com",
+  "repository": "https://github.com/pgsender/pgsender-plugin",
+  "license": "MIT",
+  "keywords": ["pgsender", "pgsender social", "pgsender crm", "pgsender seo", "pgsender mcp"],
+  "logo": "assets/logo.svg"
+}

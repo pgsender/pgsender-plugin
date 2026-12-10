@@ -1,0 +1,15 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "pgsender",
+  "version": "1.0.0",
+  "description": "PgSender for AI agents: social posting and scheduling, comments and DMs, CRM, AI content and live SEO research through the hosted PgSender MCP server. Sign in with your PgSender account on first connect.",
+  "author": {
+    "name": "PgSender",
+    "email": "support@pgsndr.com",
+    "url": "https://pgsndr.com"
+  },
+  "homepage": "https://pgsndr.com",
+  "repository": "https://github.com/pgsender/pgsender-plugin",
+  "license": "MIT",
+  "keywords": ["pgsender", "pgsender social", "pgsender crm", "pgsender seo", "pgsender mcp"]
+}
