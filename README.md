@@ -2,8 +2,8 @@
 
 # PgSender plugin
 
-Run your social media, CRM and content work from Grok, Cursor and other
-AI agents. This plugin connects your agent to the hosted **PgSender MCP server**
+Run your social media, CRM and content work from Grok Build (formerly
+Cursor) and other AI agents. This plugin connects your agent to the hosted **PgSender MCP server**
 and adds skills that teach it the right order of calls.
 
 - **Social:** publish or schedule posts across connected accounts and account
@@ -40,13 +40,13 @@ Transport: Streamable HTTP. Auth: OAuth 2.1 (discovery via
 
 ### Install
 
-- **Cursor and Cursor-format marketplaces:** install **PgSender** from the marketplace. Manifest:
-  `.cursor-plugin/plugin.json`.
-- **Grok Build:** install from the xAI plugin marketplace. Manifest:
+- **Grok Build, Agents Window (formerly Cursor):** install **PgSender** from the Grok Build
+  Marketplace. Manifest: `.cursor-plugin/plugin.json`.
+- **Grok Build, Terminal UI:** install from the xAI plugin marketplace. Manifest:
   `.grok-plugin/plugin.json` + `.mcp.json`.
 - **Agent Plugins clients:** root `plugin.json` + `mcp.json`
   ([Agent Plugins 1.0.0](https://agent-plugins.org)).
-- **Local test (Cursor):** clone this repo into `~/.cursor/plugins/local/pgsender`
+- **Local test (Agents Window):** clone this repo into `~/.cursor/plugins/local/pgsender`
   and reload.
 
 ## Skills
